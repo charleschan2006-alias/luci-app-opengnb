@@ -66,7 +66,7 @@ cd /path/to/openwrt
 ./scripts/feeds update -a
 ./scripts/feeds install -a
 
-git clone https://github.com/charleschan2006-alias/luci-app-opengnb.git package/luci-app-opengnb
+git clone https://github.com/opengnb/luci-app-opengnb.git package/luci-app-opengnb
 
 make defconfig
 make package/luci-app-opengnb/compile V=s
